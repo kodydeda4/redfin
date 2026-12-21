@@ -11,7 +11,7 @@
     <br /> -->
     <!-- <a href="#about">About</a>
     · -->
-    <a href="https://kodydeda.vercel.app/redfin">Website</a>
+    <a href="https://kodydeda.com/redfin">Website</a>
     ·
     <a href="https://github.com/kodydeda4/redfin/releases">Releases</a>
     ·
